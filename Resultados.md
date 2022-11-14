@@ -1,4 +1,4 @@
-Tabla de resultados
+
 <table class = "default">
 <tr>
 <td>$$f(x)$$</td>
